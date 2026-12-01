@@ -1,0 +1,8 @@
+{
+  "settings.media.title": "Media",
+  "settings.media.lead": "Configure image / video generation and speech recognition providers and default models. Generated files are stored in the plugin data directory and previewable in the media library below.",
+  "settings.media.imageGeneration": "Image generation",
+  "settings.media.videoGeneration": "Video generation",
+  "settings.media.speechRecognition": "Speech recognition",
+  "settings.saved": "Saved"
+}

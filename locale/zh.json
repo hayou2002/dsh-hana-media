@@ -1,0 +1,8 @@
+{
+  "settings.media.title": "多媒体",
+  "settings.media.lead": "配置图片 / 视频生成与语音识别的 provider 和默认模型。生成的文件保存在插件数据目录，可在下方媒体库预览。",
+  "settings.media.imageGeneration": "图片生成",
+  "settings.media.videoGeneration": "视频生成",
+  "settings.media.speechRecognition": "语音识别",
+  "settings.saved": "已保存"
+}

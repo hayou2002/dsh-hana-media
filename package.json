@@ -1,0 +1,60 @@
+{
+  "name": "dsh-hana-media",
+  "version": "0.2.1",
+  "dshDev": "v3",
+  "description": "hana 多媒体 — 移植自 OpenHanako（hana）多媒体板块：图片/视频生成 + 语音识别工具，配套按图片/视频两板块组织、可添加供应商并选择协议的「设置 → 多媒体」配置面板。",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "assets/*",
+    "README.md",
+    "README_EN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24"
+  },
+  "scripts": {
+    "test": "node --test test/verify.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "media",
+    "image-generation",
+    "video-generation",
+    "speech",
+    "hana"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hayou2002/dsh-hana-media.git"
+  },
+  "homepage": "https://github.com/hayou2002/dsh-hana-media#readme",
+  "bugs": {
+    "url": "https://github.com/hayou2002/dsh-hana-media/issues"
+  },
+  "license": "MIT"
+}
